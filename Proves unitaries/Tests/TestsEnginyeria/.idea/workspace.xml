@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ebcf8f30-f357-47ac-897b-69e0966d1314" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/data/DigitalSignature.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/data/HealthCardID.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/data/ProductID.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/data/ePrescripCode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/AnyCurrentPrescriptionException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/BadMedicalAppointmentException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/HealthCardIDException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/IncorrectEndingDateException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/IncorrectMedicalPrescriptionException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/IncorrectParametersException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/IncorrectTakingGuidelinesException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/MedicalReportCorruptedException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/NotInstantiatedException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/ProceduralException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/ProductAlreadyInPrescriptionException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/ProductNotInPrescriptionException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/exceptions/eSignatureException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/ConsultationTerminal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/FqUnit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/MedicalHistory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/MedicalPrescription.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/MedicalPrescriptionLine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/MedicalReport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/Posology.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/TakingGuideline.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/medicalconsultation/dayMoment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/services/HealthNationalService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/services/MedicalAppointmentsScheduling.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/SystemTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+        <option value="Enum" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3MtYRhVSLKO3oL4hKDOopXdVdXe" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.SystemTests.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ASUS\Desktop\UNI\3r curs\Enginyeria del Programari\Practica\Proves unitaries\Tests\TestsEnginyeria\src\main\java" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-125ca727e0f0-intellij.indexing.shared.core-IU-243.24978.46" />
+        <option value="bundled-js-predefined-d6986cc7102b-76f8388c3a79-JavaScript-IU-243.24978.46" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ebcf8f30-f357-47ac-897b-69e0966d1314" name="Changes" comment="" />
+      <created>1796171327511</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796171327511</updated>
+      <workItem from="1796171329142" duration="2317000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
